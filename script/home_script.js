@@ -90,6 +90,17 @@ document.addEventListener("click",(e)=>{
 
 });
 
+
+document.addEventListener("click",(e)=>{
+    const miniQuiz = e.target.closest("#mini-quiz");
+
+    if(miniQuiz) {
+        window.location.href="https://mini-sports-quiz.onrender.com";
+    }
+    
+});
+
+
 document.addEventListener("click",(e)=>{
     const volt = e.target.closest("#volt");
 
@@ -100,9 +111,9 @@ document.addEventListener("click",(e)=>{
 });
 
 document.addEventListener("click",(e)=>{
-    const volt = e.target.closest("#rewind");
+    const rewind = e.target.closest("#rewind");
 
-    if(volt) {
+    if(rewind) {
         window.location.href="https://marquizallen.github.io/rewind-cinema/";
     }
     
