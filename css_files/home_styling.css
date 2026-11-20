@@ -162,6 +162,10 @@
     cursor: pointer;
     color:white;
 }
+#gitImg,#linkedInImg:hover {
+    cursor: pointer;
+
+}
 
 /* Social media icons */
 #socials {

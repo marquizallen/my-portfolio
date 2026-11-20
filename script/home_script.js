@@ -6,6 +6,20 @@ const contactLink = document.getElementById("contactLink");
 
 const myImage = document.getElementById('myImage');
 
+const gitImg = document.getElementById('gitImg');
+const linkedInImg = document.getElementById('linkedInImg');
+
+gitImg.addEventListener('click', (e)=> {
+    window.location.href = "https://github.com/marquizallen"
+});
+
+linkedInImg.addEventListener('click',(e)=>{
+    window.location.href = "https://www.linkedin.com/in/marquiz-panganiban-b567b13b3/"
+
+});
+
+
+
 async function loadPage(url) {
     const response = await fetch(url);
     if(!response.ok) {

@@ -88,14 +88,15 @@
 #mongo{opacity: 0; animation: fadeInUp 0.8s ease-out 3.4s forwards;}
 #spring{opacity: 0; animation: fadeInUp 0.8s ease-out 3.6s forwards;}
 #angular{opacity: 0; animation: fadeInUp 0.8s ease-out 3.8s forwards;}
-#flask{opacity: 0; animation: fadeInUp 0.8s ease-out 4.0s forwards;}
-#javafx{opacity: 0; animation: fadeInUp 0.8s ease-out 4.2s forwards;}
-#docker{opacity:0; animation: fadeInUp 0.8s ease-out 4.4s forwards;}
-#git{opacity: 0; animation: fadeInUp 0.8s ease-out 4.6s forwards;}
-#cloudinary{opacity: 0; animation: fadeInUp 0.8s ease-out 4.8s forwards;}
-#html{opacity: 0; animation: fadeInUp 0.8s ease-out 5.0s forwards;}
-#css{opacity: 0; animation: fadeInUp 0.8s ease-out 5.2s forwards;}
-#yaml{opacity: 0; animation: fadeInUp 0.8s ease-out 5.4s forwards;}
+#tensorflow{opacity: 0; animation: fadeInUp 0.8s ease-out 4.0s forwards;}
+#flask{opacity: 0; animation: fadeInUp 0.8s ease-out 4.2s forwards;}
+#javafx{opacity: 0; animation: fadeInUp 0.8s ease-out 4.4s forwards;}
+#docker{opacity:0; animation: fadeInUp 0.8s ease-out 4.6s forwards;}
+#git{opacity: 0; animation: fadeInUp 0.8s ease-out 4.8s forwards;}
+#cloudinary{opacity: 0; animation: fadeInUp 0.8s ease-out 5.0s forwards;}
+#html{opacity: 0; animation: fadeInUp 0.8s ease-out 5.2s forwards;}
+#css{opacity: 0; animation: fadeInUp 0.8s ease-out 5.4s forwards;}
+#yaml{opacity: 0; animation: fadeInUp 0.8s ease-out 5.6s forwards;}
 
 #java img {height: 80px;filter:invert();}
 #python img {height: 50px;}
@@ -107,6 +108,7 @@
 #mongo img {height: 30px;}
 #spring img {height: 60px;filter: invert();}
 #angular img {height: 60px;filter:invert();}
+#tensorflow img {height: 80px;}
 #flask img{height:60px; filter:invert();}
 #javafx img {height: 60px;filter:grayscale();}
 #docker img {height: 60px;filter:invert();}
