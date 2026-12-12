@@ -9,6 +9,7 @@ const myImage = document.getElementById('myImage');
 const gitImg = document.getElementById('gitImg');
 const linkedInImg = document.getElementById('linkedInImg');
 
+
 gitImg.addEventListener('click', (e)=> {
     window.location.href = "https://github.com/marquizallen"
 });
@@ -85,7 +86,8 @@ document.addEventListener("click",(e)=>{
 document.addEventListener("click",(e)=>{
     const allStaff= e.target.closest("#allstaff");
     if(allStaff) {
-        loadPage("html_files/project_divs/allstaff.html")
+        loadPage("html_files/project_divs/allstaff.html");
+        console.log("All Staff");    
     }
 });
 
@@ -133,5 +135,12 @@ document.addEventListener("click",(e)=>{
     
 });
 
+document.addEventListener("click", (e)=>{
+    const explore_allstaff = e.target.closest("#as_exploreButton");
 
+    if(explore_allstaff) {
+        window.location.href="https://github.com/marquizallen/allStaff";
+    }
+
+});
 

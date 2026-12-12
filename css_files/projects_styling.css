@@ -6,6 +6,7 @@
 
     opacity: 0;
     animation: fadeInUp 1.0s ease-out forwards;
+    
 }
 .displayHeader {
     font-family: 'Avenir';
@@ -50,7 +51,7 @@
 #allstaff {
     background: linear-gradient(90deg, #363636, #282828);
     color: rgb(255, 255, 255);
-    font-family: 'Skia Black';
+    font-family: 'Skia Black', sans-serif;
     font-size: 50px;
     letter-spacing: 3px;
     border-radius: 15px;

@@ -1,8 +1,9 @@
 #asHeader {
-    font-family: 'Skia Black';
+    font-family: 'Skia Black', sans-serif;
+    font-weight: 900;
     letter-spacing: 4px;
     margin-bottom: 3px;
-    background: linear-gradient(70deg, #a2efbc, #2d4734);
+    background: linear-gradient(70deg, #c5f17a, #2d4734);
     background-size: cover;
     -webkit-background-clip: text;
     background-clip: text;
@@ -37,13 +38,21 @@
     width: 200px;
     font-size: 20px;
 
-    font-family: 'Skia Black';
-    background-color: #6d6d6d;
+    font-family: 'Skia Black', sans-serif;
+    background-color: #c5f17a;
     color:#0b0b0b;
     border-radius: 15px;
 
     border-color: transparent;
     font-weight: bold;
-    
+
+    transition: all 0.2s ease;
+
+}
+
+#as_exploreButton:hover {
+    cursor:pointer;
+    background-color:#8fad5b;
+    color: white;
 
 }
