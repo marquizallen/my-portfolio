@@ -144,3 +144,12 @@ document.addEventListener("click", (e)=>{
 
 });
 
+document.addEventListener("click",(e)=> {
+    const explore_timeframe = e.target.closest("#tf_exploreButton");
+
+    if(explore_timeframe) {
+        window.location.href="https://github.com/marquizallen/time-frame-repository";    
+    }
+
+});
+

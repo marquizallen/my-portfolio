@@ -44,12 +44,18 @@
     font-size: 20px;
 
     font-family: 'Noteworthy';
-    background-color: #858585;
+    background-color: #e5aeed;
     color:#1d1d1d;
     border-radius: 15px;
 
     border-color: transparent;
     font-weight: bold;
-    
+
+    transition: all 0.3s ease;
+}
+#tf_exploreButton:hover {
+    cursor: pointer;
+    background-color:#6d6d6d;
+    color: white;
 
 }
